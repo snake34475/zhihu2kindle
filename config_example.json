@@ -1,0 +1,8 @@
+{
+  "sender_email": "your_email@gmail.com",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "sender_password": "your_app_password",
+  "kindle_email": "your_kindle@kindle.com",
+  "use_ssl": false
+}
